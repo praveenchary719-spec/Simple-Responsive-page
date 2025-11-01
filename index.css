@@ -1,0 +1,75 @@
+html,body{
+    margin: 0%;
+    height: 100%;
+}
+header{
+    height: 50px;
+    width: 100%;
+    background: linear-gradient(90deg, rgb(223, 113, 168),rgb(101, 101, 238));
+    /*line-height: 50px; */  
+}
+footer{
+    height: 30px;
+    width: 100%;
+    background: linear-gradient(90deg,rgb(223,113,168),rgb(101,101,238));
+    color: white;
+    line-height: 30px;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height: calc(100% - 80px);
+}
+header nav{
+    display: flex; 
+    justify-content: space-between;
+    text-align: center; 
+}
+header nav .logo{
+    font-size: 14pt;
+    font-weight: bold;
+    padding-left: 15px; 
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+}
+header nav ul li{
+    margin: 0px 15px;
+  
+}
+header nav .menu{
+    display: none;
+}
+/* Responsiveness */
+@media(max-width: 768px){
+    header{
+        line-height: 50px;
+    }
+    header nav ul{
+        display: none;
+        position: absolute;
+        top: 50px;
+        left: o;
+        background: linear-gradient(90deg, rgb(134, 134, 238), rgb(216, 104, 216));
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    header nav .menu{
+        display: block;
+        font-size: 16pt;
+        margin-right: 15px;
+    }
+    header nav ul .active{
+        display: block;
+    }
+    header nav ul li{
+        background:linear-gradient(90deg,rgb(134, 134, 238, rgb(216,104,216)));
+        margin: 2px 0 0 0;
+        padding: 0;
+    }
+}
